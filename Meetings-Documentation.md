@@ -1,0 +1,1 @@
+Under this tab you will find the description of what was discussed during the team meetings and what decisions were taken.
