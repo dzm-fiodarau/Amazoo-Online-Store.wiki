@@ -8,7 +8,7 @@ On this page you will find the description of what was discussed during the team
 * Team agrees to work with ASP.NET (HTML, CSS, JavaScript, C#).
 * Possibility of hosting the web application with Microsoft Azure discussed, but to confirm later in the project.
 * Tools to manipulate data in the web application discussed, but to be decided (TBD) later.
-* Tasks for Sprint 1 discussed and some issues for them are created.
+* Tasks for Sprint 1 discussed and some issues on GitHub for them are created.
 * **Next meeting scheduled Jan. 26th at 12:00 (noon)**
 
 # Sprint 2
