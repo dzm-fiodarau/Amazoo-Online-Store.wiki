@@ -11,6 +11,14 @@ On this page you will find the description of what was discussed during the team
 * Tasks for Sprint 1 discussed and some issues on GitHub for them are created.
 * **Next meeting scheduled Jan. 26th at 12:00 (noon)**
 
+## Meeting 2 (Jan. 26th, from 12:00 to 13:00)
+* Tasks for Sprint 1 assigned to different people.
+* Objective and description of the project written down with 3 teammates.
+* Discussion about how to use Git Bash.
+* Discussion about pull request functionality.
+* Confirmation of the programming languages and framework to be used for the project.
+* Way of communication to talk about finalizing Sprint 1 chosen: **Thursday afternoon, Jan. 27th in the Discord chat.**
+
 # Sprint 2
 
 # Sprint 3
