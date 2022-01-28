@@ -1,7 +1,7 @@
 Description for the back end
 
-
-
+# Hosting
+It would be nice to host the app right away to test it more conventiantly.
 # Databases
 ## Technology
 The techology used to implement the databases is to be determined.
