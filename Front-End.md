@@ -17,6 +17,8 @@ Description for the front end
 * Payment
 
 # Style
+## Name
+We need a name for the app.
 ## Logo
 We need a logo(s) in vector file format
 ## Color Palette
