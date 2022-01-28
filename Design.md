@@ -18,6 +18,7 @@ Design pages for front and back end
 * Category
 * Condition (New/Used)
 * Tags
+* Stock / Inventory
 ### Users/Admins
 * First Name
 * Last Name
