@@ -6,6 +6,8 @@ Design pages for front and back end
 
 # Back End
 ## Databases
+### Technology
+The techology used to implement the databases is to be determined.
 ### Products
 * Title
 * Subtitle
