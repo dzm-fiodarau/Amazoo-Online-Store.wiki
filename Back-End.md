@@ -1,13 +1,13 @@
 Description for the back end
 
-# Hosting
+## Hosting
 It would be nice to host the app right away to test it more conventiantly.
-# Databases
-## Technology
+## Databases
+### Technology
 The techology used to implement the databases is to be determined.
-## Dummy data
+### Dummy data
 It might be usefull to have some dummy data to fill and test the databases.
-## Products
+### Products
 * Title
 * Subtitle
 * Seller
@@ -20,7 +20,7 @@ It might be usefull to have some dummy data to fill and test the databases.
 * Condition (New/Used)
 * Tags
 * Stock / Inventory
-## Users/Admins
+### Users/Admins
 * First Name
 * Last Name
 * Email
