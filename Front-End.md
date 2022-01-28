@@ -17,6 +17,8 @@ Description for the front end
 * Payment
 
 # Style
+## Logo
+We need a logo(s) in vector file format
 ## Color Palette
 We need to pick a color palatte. 
 They need to be clearly defined with hex or hsl (because hsl has shading):<br /> 
