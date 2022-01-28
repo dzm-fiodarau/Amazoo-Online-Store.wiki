@@ -13,7 +13,7 @@ Description for the front end
 # Style
 ## Color Palette
 We need to pick a color palatte. 
-They need to be clearly defined with hex or hsl (because hsl has shading):
+They need to be clearly defined with hex or hsl (because hsl has shading):<br /> 
 [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp)
 * Background : #ff0000
 * Menus : #ff0000
