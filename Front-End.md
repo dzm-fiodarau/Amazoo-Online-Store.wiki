@@ -1,5 +1,11 @@
 Description for the front end
 # Structure
+## GUI (Mobile or Desktop)
+* Navbar
+* Side Cart
+* Header
+* Footer
+## Site Map
 * Homepage
 * Login
 * Sign up
