@@ -21,6 +21,8 @@ The techology used to implement the databases is to be determined.
 ## Users/Admins
 * First Name
 * Last Name
+* Email
+* Password
 * Address
 * Admin/User
 * Cart
