@@ -7,7 +7,7 @@ It would be nice to host the app right away to test it more conventiantly.
 The techology used to implement the databases is to be determined.
 ### Dummy data
 It might be usefull to have some dummy data to fill and test the databases.<br/>
-[https://randomuser.me/api]
+[https://randomuser.me/api](asdf)
 ### Products
 * Title
 * Subtitle
