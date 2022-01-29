@@ -6,7 +6,8 @@ It would be nice to host the app right away to test it more conventiantly.
 ### Technology
 The techology used to implement the databases is to be determined.
 ### Dummy data
-It might be usefull to have some dummy data to fill and test the databases.
+It might be usefull to have some dummy data to fill and test the databases.<br/>
+[https://randomuser.me/api]
 ### Products
 * Title
 * Subtitle
