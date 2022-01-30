@@ -21,6 +21,20 @@ On this page you will find the description of what was discussed during the team
 
 # Sprint 2
 
+## Meeting 3 (Jan. 30th, from 15:00 to 15:47)
+* Confirmation with the team on who will be there in person for the meeting with the TA on Friday (at least 4 people)
+* Setting the goals for Sprint 2
+  * Finish core feature 1 "Browse Items"
+  * Make significant progress on core feature 2 "Shopping Cart"
+* Discussion about how to start working on the project
+  * Each one should try to create a basic home page and present it to others when it is ready
+  * After this base is constructed, user stories will be assigned and people will be able to code
+* Reminder to the team of the importance of descriptive commit messages with reference numbers to issues
+* Reminder to create a different branch for commits
+  * A pull request should be created for that branch
+  * Review of the commit should be assigned to another teammate
+* A Beta branch is created for testing the commits before merging it to the main branch
+
 # Sprint 3
 
 # Sprint 4
