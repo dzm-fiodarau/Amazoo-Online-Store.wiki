@@ -35,6 +35,17 @@ On this page you will find the description of what was discussed during the team
   * Review of the commit should be assigned to another teammate
 * A Beta branch is created for testing the commits before merging it to the main branch
 
+## Meeting 4 (Feb. 7th, from 19:00 to 20:30)
+* Assignment of most of the user stories to people
+* Discussion about database
+  * Products table + all of its features
+  * Users table + all of its features
+  * Orders table (needs more discussion about the implementation)
+* Relative effort evaluation of the user stories to finish for Sprint 2
+  * In team, user stories were placed from least to most difficult
+  * Story points were given to each user story
+* **Next meeting scheduled Feb. 12th around 15:30**
+
 # Sprint 3
 
 # Sprint 4
