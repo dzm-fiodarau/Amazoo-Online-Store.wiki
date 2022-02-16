@@ -51,7 +51,7 @@ On this page you will find the description of what was discussed during the team
   * Everybody can access the same SQL database from their own computer
 * The progress of everyone's tasks was discussed
 * The general layout of the website was presented to the team
-* **Next meeting Thursday afternoon**
+* **Next meeting scheduled Feb. 17th afternoon**
 
 # Sprint 3
 
