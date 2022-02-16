@@ -46,6 +46,13 @@ On this page you will find the description of what was discussed during the team
   * Story points were given to each user story
 * **Next meeting scheduled Feb. 12th around 15:30**
 
+## Meeting 5 (Feb. 14th, from 19:00 to 19:30)
+* The database is remote now and this information was presented to the team
+  * Everybody can access the same SQL database from their own computer
+* The progress of everyone's tasks was discussed
+* The general layout of the website was presented to the team
+* **Next meeting Thursday afternoon**
+
 # Sprint 3
 
 # Sprint 4
