@@ -53,6 +53,14 @@ On this page you will find the description of what was discussed during the team
 * The general layout of the website was presented to the team
 * **Next meeting scheduled Feb. 17th afternoon**
 
+## Meeting 6 (Feb. 17th, from 14:00 to 15:30)
+* The progress on different features was discussed
+* For some user stories, the decision to continue working on it in Sprint 3 was taken
+* The shopping cart feature is buggy so we will leave it in the beta branch for now
+* Story points, risk, and priority for user stories of Sprint 3 were decided
+* Some teammates don't seem to communicate and do nothing in the project (MAYBE DROPPED OUT OF COURSE)
+  * **TO ASK THE TA WHAT TO DO WITH THESE TEAMMATES**
+
 # Sprint 3
 
 # Sprint 4
