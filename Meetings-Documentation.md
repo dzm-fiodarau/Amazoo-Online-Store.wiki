@@ -63,4 +63,13 @@ On this page you will find the description of what was discussed during the team
 
 # Sprint 3
 
+## Meeting 7 (Feb. 28th, from 19:00 to 19:55)
+* Update on what was already done and what part of the code needs fixing (shopping cart especially)
+* The User Stories were reassigned so that everyone has a feature to work on
+* The tasks were described to the appropriate people so that the work to be done would be clear
+* The additional feature on which we will work during Sprint 4 was decided: Product Rating System
+* **Next meeting scheduled Mar. 7th 19:00
+
+## Meeting 8 (Mar. 7th, from 19:00 to )
+
 # Sprint 4
