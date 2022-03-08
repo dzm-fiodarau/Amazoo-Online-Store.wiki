@@ -70,6 +70,10 @@ On this page you will find the description of what was discussed during the team
 * The additional feature on which we will work during Sprint 4 was decided: Product Rating System
 * **Next meeting scheduled Mar. 7th 19:00
 
-## Meeting 8 (Mar. 7th, from 19:00 to )
+## Meeting 8 (Mar. 7th, from 19:00 to 19:32)
+* A deadline was set for Sunday Mar. 13th to try and finish most of the features
+* The plan is to put everything together in the beginning of next week
+* Acceptance test writing for User Stories was assigned to teammates
+* **Next meeting scheduled Mar. 13th in the afternoon**
 
 # Sprint 4
