@@ -74,6 +74,7 @@ On this page you will find the description of what was discussed during the team
 * A deadline was set for Sunday Mar. 13th to try and finish most of the features
 * The plan is to put everything together in the beginning of next week
 * Acceptance test writing for User Stories was assigned to teammates
+* Documenting the architecture with the block diagram was assigned to a teammate
 * **Next meeting scheduled Mar. 13th in the afternoon**
 
 # Sprint 4
