@@ -7,6 +7,9 @@ To navigate through the Wiki please see the tabs to the right of this text.
 ### Useful Links
 [How to write MarkDown](https://www.markdownguide.org/cheat-sheet/)<br/>
 [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.asp)
-### Schedule and Deadlines
+
+
+# Architecture Block Diagram
+
 
 
