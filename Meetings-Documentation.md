@@ -77,4 +77,12 @@ On this page you will find the description of what was discussed during the team
 * Documenting the architecture with the block diagram was assigned to a teammate
 * **Next meeting scheduled Mar. 13th in the afternoon**
 
+## Meeting 8 (Mar. 13th, from 19:00 to 20:00)
+* Some programming tasks were reassigned as some did not meet the deadline
+* The architecture block diagram was presented to the team and a discussion followed
+* Discussion about the acceptance tests that have been written
+* Planning of the merge of different branches in the Github repository
+* Evaluation of story points, priority, and risk for User Stories of Sprint 4
+* **Next meeting scheduled Mar. 17th**
+
 # Sprint 4
