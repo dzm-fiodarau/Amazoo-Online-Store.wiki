@@ -68,7 +68,7 @@ On this page you will find the description of what was discussed during the team
 * The User Stories were reassigned so that everyone has a feature to work on
 * The tasks were described to the appropriate people so that the work to be done would be clear
 * The additional feature on which we will work during Sprint 4 was decided: Product Rating System
-* **Next meeting scheduled Mar. 7th 19:00
+* **Next meeting scheduled Mar. 7th 19:00**
 
 ## Meeting 8 (Mar. 7th, from 19:00 to 19:32)
 * A deadline was set for Sunday Mar. 13th to try and finish most of the features
@@ -77,12 +77,17 @@ On this page you will find the description of what was discussed during the team
 * Documenting the architecture with the block diagram was assigned to a teammate
 * **Next meeting scheduled Mar. 13th in the afternoon**
 
-## Meeting 8 (Mar. 13th, from 19:00 to 20:00)
+## Meeting 9 (Mar. 13th, from 19:00 to 20:00)
 * Some programming tasks were reassigned as some did not meet the deadline
 * The architecture block diagram was presented to the team and a discussion followed
 * Discussion about the acceptance tests that have been written
 * Planning of the merge of different branches in the Github repository
 * Evaluation of story points, priority, and risk for User Stories of Sprint 4
 * **Next meeting scheduled Mar. 17th**
+
+## Meeting 10 (Mar. 17th, from 13:00 to 13:25)
+* Discussion about 3 core features finalization
+* Discussion about what is left to merge to have the complete website ready
+* Decided who will be presenting to the TA on Mar. 18th
 
 # Sprint 4
