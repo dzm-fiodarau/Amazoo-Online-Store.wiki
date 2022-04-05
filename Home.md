@@ -10,6 +10,5 @@ To navigate through the Wiki please see the tabs to the right of this text.
 
 
 # Architecture Block Diagram
-![Architecture](https://user-images.githubusercontent.com/78175065/158893271-efc5134c-2569-4259-b267-ab86516b53a2.JPG)
-
+![Architecture](https://user-images.githubusercontent.com/78175065/161787690-977f959b-4be2-45a8-9a87-1df9ab6ec55c.JPG)
 
