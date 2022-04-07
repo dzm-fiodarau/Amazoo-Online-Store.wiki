@@ -91,3 +91,14 @@ On this page you will find the description of what was discussed during the team
 * Decided who will be presenting to the TA on Mar. 18th
 
 # Sprint 4
+
+## Meeting 11 (Mar. 27th, from 14:30 to 14:50)
+* Discussion about what needs to be done for Sprint 4
+* Discussion about the Review feature of the website
+* Discussion about tests(what components to test) that will be part of the CI
+* **Next meeting scheduled Apr. 4th around 19:00**
+
+## Meeting 12 (Apr. 4th, from 19:00 to 19:43)
+* Discussion about already finalized features
+* Work on presentation slides for Friday, Apr. 8th
+* Chose the coding style to enforce in our code
