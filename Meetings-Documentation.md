@@ -101,4 +101,13 @@ On this page you will find the description of what was discussed during the team
 ## Meeting 12 (Apr. 4th, from 19:00 to 19:43)
 * Discussion about already finalized features
 * Work on presentation slides for Friday, Apr. 8th
-* Chose the coding style to enforce in our code
+* Chose the coding style to enforce in our code : **Microsoft's Conventions for C#**
+* Assigned a person to apply these conventions in our project
+* **Next meeting scheduled Apr. 7th at 11:00**
+
+## Meeting 13 (Apr. 7th, from 11:00 to 11:37)
+* Looked at the tests as a team
+* Merged tests with the main branch
+* Talked about Code Refactoring
+* Discussion about final things to do to finish Sprint 4
+* Discussion about tomorrow's presentation
